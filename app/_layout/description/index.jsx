@@ -21,18 +21,7 @@ export function Description() {
           </Title>
         </div>
 
-        <div className='basis-full lg:basis-4/12'>
-          <ParallaxFade>
-            <Balancer
-              as='p'
-              className='mt-2 text-base leading-relaxed text-muted-foreground sm:text-xl lg:text-2xl'
-            >
-              57 repositories. 6+ Hirevo iterations. 4 hackathon wins. My stack
-              spans PyTorch, Next.js, TypeScript, and Python — from model
-              training to production deployment.
-            </Balancer>
-          </ParallaxFade>
-        </div>
+
       </Wrapper>
     </article>
   );

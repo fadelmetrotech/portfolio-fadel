@@ -4,7 +4,7 @@ export const socialMedias = [
     title: 'Github',
   },
   {
-    href: 'https://www.linkedin.com/in/fadel-abderrahmene-400386285/',
+    href: 'https://www.linkedin.com/in/fadel-abderrahmane-400386285/',
     title: 'LinkedIn',
   },
   {

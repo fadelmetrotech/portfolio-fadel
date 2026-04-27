@@ -53,7 +53,7 @@ export function Contact() {
         <div>
           <h6 className='mb-8 text-sm font-bold uppercase text-muted-foreground'>Work With Me:</h6>
           <a href='mailto:fadelabderrahmane4@gmail.com'>
-            <h4 className='text-3xl font-medium transition-opacity hover:opacity-70 lg:text-4xl'>
+            <h4 className='break-all text-xl font-medium transition-opacity hover:opacity-70 sm:text-2xl lg:text-4xl'>
               fadelabderrahmane4@gmail.com
             </h4>
           </a>

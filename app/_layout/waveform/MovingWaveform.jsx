@@ -190,6 +190,7 @@ export default function MovingWaveform({ children, isMobile }) {
           left: 0,
           width: '100.1%',
           height: '100%',
+          display: isMobile ? 'none' : 'block',
         }}
         onMouseEnter={onMouseEnter}
         onMouseLeave={onMouseLeave}
