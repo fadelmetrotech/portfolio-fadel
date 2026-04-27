@@ -3,6 +3,7 @@
 import { useRef } from 'react';
 import { motion } from 'framer-motion';
 import Link from 'next/link';
+
 import { socialMedias } from '@/data';
 
 export function Contact() {

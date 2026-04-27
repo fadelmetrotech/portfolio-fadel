@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CV - Fadel Abderrahmane</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #111827;
+            --secondary: #4b5563;
+            --accent: #3b82f6;
+            --bg: #ffffff;
+            --text: #1f2937;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, sans-serif;
+            line-height: 1.5;
+            color: var(--text);
+            background: #f3f4f6;
+            padding: 40px 20px;
+        }
+
+        .cv-container {
+            max-width: 850px;
+            margin: 0 auto;
+            background: var(--bg);
+            padding: 50px;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            position: relative;
+        }
+
+        header {
+            border-bottom: 2px solid var(--primary);
+            padding-bottom: 30px;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            font-size: 32px;
+            font-weight: 700;
+            color: var(--primary);
+            text-transform: uppercase;
+            letter-spacing: -0.025em;
+            margin-bottom: 5px;
+        }
+
+        .subtitle {
+            font-size: 18px;
+            font-weight: 500;
+            color: var(--accent);
+            margin-bottom: 15px;
+        }
+
+        .contact-info {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 10px;
+            font-size: 14px;
+            color: var(--secondary);
+        }
+
+        .contact-info a {
+            color: inherit;
+            text-decoration: none;
+        }
+
+        section {
+            margin-bottom: 30px;
+        }
+
+        h2 {
+            font-size: 18px;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: var(--primary);
+            margin-bottom: 15px;
+            border-bottom: 1px solid #e5e7eb;
+            padding-bottom: 5px;
+        }
+
+        .exp-item {
+            margin-bottom: 20px;
+        }
+
+        .exp-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: baseline;
+            margin-bottom: 5px;
+        }
+
+        .exp-title {
+            font-weight: 600;
+            font-size: 16px;
+        }
+
+        .exp-company {
+            font-weight: 500;
+            color: var(--secondary);
+            font-size: 14px;
+        }
+
+        .exp-date {
+            font-size: 13px;
+            color: var(--secondary);
+        }
+
+        .exp-desc {
+            font-size: 14px;
+            color: var(--text);
+            margin-top: 5px;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+        }
+
+        .skill-category h3 {
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 5px;
+        }
+
+        .skill-list {
+            font-size: 14px;
+            color: var(--secondary);
+        }
+
+        .projects-item {
+            margin-bottom: 15px;
+        }
+
+        .project-name {
+            font-weight: 600;
+            font-size: 15px;
+        }
+
+        .project-desc {
+            font-size: 14px;
+            margin-top: 2px;
+        }
+
+        @media print {
+            body {
+                background: none;
+                padding: 0;
+            }
+            .cv-container {
+                box-shadow: none;
+                padding: 0;
+            }
+            .no-print {
+                display: none;
+            }
+        }
+
+        .no-print {
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .btn {
+            background: var(--primary);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: 500;
+            display: inline-block;
+            cursor: pointer;
+            border: none;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="no-print">
+        <button class="btn" onclick="window.print()">Print to PDF</button>
+    </div>
+
+    <div class="cv-container">
+        <header>
+            <h1>Fadel Abderrahmane</h1>
+            <div class="subtitle">AI Engineer & Full-Stack Developer</div>
+            <div class="contact-info">
+                <div>📧 fadelabderrahmane4@gmail.com</div>
+                <div>📍 Algeria</div>
+                <div>🔗 <a href="https://github.com/fadelmetrotech">github.com/fadelmetrotech</a></div>
+                <div>🔗 <a href="https://www.linkedin.com/in/fadel-abderrahmane-400386285/">linkedin.com/in/fadel-abderrahmane</a></div>
+            </div>
+        </header>
+
+        <section>
+            <h2>Summary</h2>
+            <p class="exp-desc">
+                Passionate Software Engineer specializing in Building the AI Voice of Algeria. Expert in Large Language Models (LLMs), custom Text-to-Speech (TTS) synthesis, and complex workflow automation. Proven track record of delivering high-performance full-stack applications and intelligent automation systems.
+            </p>
+        </section>
+
+        <section>
+            <h2>Experience</h2>
+            
+            <div class="exp-item">
+                <div class="exp-header">
+                    <span class="exp-title">Voice213</span>
+                    <span class="exp-date">2024 - Present</span>
+                </div>
+                <div class="exp-company">Co-founder & Lead AI Developer</div>
+                <div class="exp-desc">
+                    Developed a dedicated Text-to-Speech platform optimized for the Algerian dialect (Darija), trained on 214+ hours of processed audio. Built the complete stack — from PyTorch model training and fine-tuning to Next.js frontend and real-time inference API deployment.
+                </div>
+            </div>
+
+            <div class="exp-item">
+                <div class="exp-header">
+                    <span class="exp-title">Hirevo & Confirmili</span>
+                    <span class="exp-date">2024 - Present</span>
+                </div>
+                <div class="exp-company">AI Engineer & Full-Stack Developer</div>
+                <div class="exp-desc">
+                    Iteratively built Hirevo from v0 to v2.5, an AI-powered hiring platform with intelligent candidate matching and automated screening. Simultaneously developing Confirmili, an AI e-commerce chatbot automating order confirmations via native Darija voice synthesis.
+                </div>
+            </div>
+
+            <div class="exp-item">
+                <div class="exp-header">
+                    <span class="exp-title">Automation & Workflow Engineering</span>
+                    <span class="exp-date">Ongoing</span>
+                </div>
+                <div class="exp-company">Specialist</div>
+                <div class="exp-desc">
+                    Expert in building complex business automation pipelines using **n8n**, Zapier, and custom Python scripts. Integrated various AI models (LLMs, TTS) into automated workflows to eliminate manual bottlenecks and optimize operational efficiency.
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <h3>Artificial Intelligence</h3>
+                    <div class="skill-list">LLMs, TTS, PyTorch, Model Fine-tuning, NLP, Model Deployment</div>
+                </div>
+                <div class="skill-category">
+                    <h3>Full-Stack Development</h3>
+                    <div class="skill-list">Next.js, React, TypeScript, Node.js, Python, Tailwind CSS</div>
+                </div>
+                <div class="skill-category">
+                    <h3>Automation</h3>
+                    <div class="skill-list">n8n, Zapier, Webhooks, API Integration, Intelligent Workflows</div>
+                </div>
+                <div class="skill-category">
+                    <h3>Tools & Ops</h3>
+                    <div class="skill-list">Git, Docker, Vercel, AWS/Cloud Deployment, PostgreSQL</div>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Accomplishments</h2>
+            <ul class="exp-desc" style="padding-left: 20px;">
+                <li>4-time Hackathon Winner in AI and Software Engineering.</li>
+                <li>Built 57+ repositories across various AI and web projects.</li>
+                <li>Successfully fine-tuned and deployed Darija-specific TTS models for commercial use.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Education</h2>
+            <div class="exp-item">
+                <div class="exp-header">
+                    <span class="exp-title">Software Engineering / AI focus</span>
+                    <span class="exp-date">Algeria</span>
+                </div>
+                <div class="exp-desc">
+                    Academic foundation in Artificial Intelligence and Automation.
+                </div>
+            </div>
+        </section>
+    </div>
+
+</body>
+</html>

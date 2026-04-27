@@ -179,7 +179,7 @@ function MacbookFrame({ src, alt, href, internal, i }) {
           className='relative w-full'
         >
           {/* Floating Shadow */}
-          <div className='absolute -bottom-[4vw] left-1/2 h-[2vw] w-4/5 -translate-x-1/2 rounded-full bg-black/20 blur-2xl transition-all duration-500 group-hover:scale-110 group-hover:bg-black/30' />
+          <div className='absolute bottom-[-4vw] left-1/2 h-[2vw] w-4/5 -translate-x-1/2 rounded-full bg-black/20 blur-2xl transition-all duration-500 group-hover:scale-110 group-hover:bg-black/30' />
 
           {/* Macbook Body */}
           <div

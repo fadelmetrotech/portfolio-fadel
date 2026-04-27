@@ -1,6 +1,7 @@
 'use client';
 
 import { MagneticButton } from '@/components';
+
 import { NavbarBrand } from './brand';
 import { NavbarList } from './list';
 
