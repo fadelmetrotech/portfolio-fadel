@@ -37,9 +37,9 @@ export function Header() {
         quality={100}
       />
 
-      <div className='relative flex h-full flex-col-reverse justify-between gap-2 md:justify-normal'>
+      <div className='relative flex h-full flex-col-reverse justify-between gap-4 p-4 md:justify-normal md:p-0'>
         <div className='-mb-4 select-none'>
-          <h1 className='text-[max(4em,10vw)] md:text-[max(6em,10vw)]'>
+          <h1 className='text-[max(5em,10vw)] md:text-[max(6em,10vw)]'>
             <ParallaxSlider repeat={4} baseVelocity={2}>
               <span className='pe-12'>
                 Fadel Abderrahmane
@@ -49,15 +49,15 @@ export function Header() {
           </h1>
         </div>
 
-        <div className='mb-auto ml-auto mt-36 md:mb-60'>
-          <div className='mx-4 sm:mx-10 md:mx-36'>
-            <div className='relative -left-6 top-2 mb-2 md:mb-1'>
-              <MoveDownRight size={36} strokeWidth={1.5} />
+        <div className='mt-[42vh] mr-auto md:mb-60 md:ml-auto md:mr-0 md:mt-0'>
+          <div className='mx-2 sm:mx-10 md:mx-36'>
+            <div className='relative -left-2 top-0 mb-2 md:mb-1'>
+              <MoveDownRight size={36} strokeWidth={1.5} className='max-md:rotate-0' />
             </div>
 
-            <h4 className='text-[clamp(1.5em,2.5vw,2.75em)]'>
-              <span className='block'>AI Engineer</span>
-              <span className='block'>&amp; Full-Stack Developer</span>
+            <h4 className='text-[clamp(1.25em,2.5vw,2.75em)] md:text-[clamp(1.5em,2.5vw,2.75em)]'>
+              <span className='block text-background/90'>AI Engineer</span>
+              <span className='block text-background/90'>&amp; Full-Stack Developer</span>
             </h4>
           </div>
         </div>

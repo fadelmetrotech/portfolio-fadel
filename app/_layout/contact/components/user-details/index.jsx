@@ -53,32 +53,26 @@ export function UserDetails({ transformX }) {
       </Row>
 
       <Row>
-        <div className='flex w-full flex-col gap-4 lg:flex-row'>
-          <div>
+        <div className='flex w-full flex-col gap-12 lg:flex-row lg:justify-between'>
+          <div className='flex flex-col gap-4'>
+            <h6 className='text-sm uppercase text-muted-foreground'>Work With Me:</h6>
             <a href='mailto:contact@fadel.dev'>
-              <MagneticButton
-                variant='outline'
-                size='md'
-                className='w-full border-muted-foreground'
-              >
-                contact@fadel.dev
-              </MagneticButton>
+              <h4 className='text-3xl font-medium lg:text-[2.3vw]'>contact@fadel.dev</h4>
             </a>
           </div>
-          <div>
-            <a
-              href='https://github.com/fadelmetrotech'
-              target='_blank'
-              rel='noopener noreferrer'
-            >
-              <MagneticButton
-                variant='outline'
-                size='md'
-                className='w-full border-muted-foreground'
-              >
-                GitHub Profile
-              </MagneticButton>
-            </a>
+          <div className='flex flex-col gap-4'>
+            <h6 className='text-sm uppercase text-muted-foreground'>Sitemap</h6>
+            <ul className='flex flex-col gap-2'>
+              <li>
+                <Link href='/'>Home</Link>
+              </li>
+              <li>
+                <Link href='/about'>About</Link>
+              </li>
+              <li>
+                <Link href='/contact'>Contact</Link>
+              </li>
+            </ul>
           </div>
         </div>
       </Row>

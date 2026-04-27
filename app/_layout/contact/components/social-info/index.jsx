@@ -28,14 +28,18 @@ export function SocialInfo() {
       <div className='flex flex-wrap items-stretch justify-between gap-5'>
         <div className='flex flex-wrap gap-6 sm:gap-8'>
           <div>
-            <ListTitle>Version</ListTitle>
-            <p className='mt-7'>2022 © Edition</p>
+            <ListTitle>Location</ListTitle>
+            <p className='mt-7'>Based in Algeria</p>
           </div>
           <div>
             <ListTitle>Local time</ListTitle>
             <p className='mt-7'>
-              <time>04:01 PM GMT+2</time>
+              <time>04:01 PM GMT+1</time>
             </p>
+          </div>
+          <div>
+            <ListTitle>Availability</ListTitle>
+            <p className='mt-7'>Currently available for projects</p>
           </div>
         </div>
 

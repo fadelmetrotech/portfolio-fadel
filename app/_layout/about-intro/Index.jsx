@@ -43,6 +43,14 @@ export default function AboutIntro() {
 
           {/* Right Image Container */}
           <div className='relative mt-12 lg:col-span-8 lg:col-start-9 lg:mt-0'>
+            <div className='mb-12'>
+              <h6 className='text-xl leading-relaxed text-muted-foreground lg:text-[1.5vw]'>
+                A passionate software engineer hailing from Algeria.
+                Specializing in AI-driven applications and full-stack solutions.
+                I am dedicated to bringing high-performance systems to life
+                with clean, scalable, and efficient code.
+              </h6>
+            </div>
             <motion.div
               className='relative aspect-square w-full overflow-hidden rounded-[2.5vw]'
               style={{ y }}
