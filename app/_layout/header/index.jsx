@@ -18,7 +18,7 @@ export function Header() {
     >
       <Image
         src='/fadel-hero.png'
-        className='object-cover object-center'
+        className='object-cover object-[center_25%]'
         fill={true}
         sizes='100vw'
         alt='Fadel Abderrahmane - AI Engineer & Full-Stack Developer'
@@ -26,9 +26,9 @@ export function Header() {
         quality={100}
       />
 
-      <div className='relative flex h-full flex-col justify-end gap-2 md:flex-col-reverse md:justify-normal'>
+      <div className='relative flex h-full flex-col justify-end gap-2'>
         <div className='-mb-4 select-none'>
-          <h1 className='text-[max(6em,10vw)]'>
+          <h1 className='text-[max(4em,10vw)] md:text-[max(6em,10vw)]'>
             <ParallaxSlider repeat={4} baseVelocity={2}>
               <span className='pe-12'>
                 Fadel Abderrahmane
@@ -38,13 +38,13 @@ export function Header() {
           </h1>
         </div>
 
-        <div className='mb-16 sm:mb-24 md:mb-60 md:ml-auto'>
-          <div className='mx-4 max-md:my-8 sm:mx-10 md:mx-36'>
+        <div className='mb-16 ml-auto sm:mb-24 md:mb-60'>
+          <div className='mx-4 sm:mx-10 md:mx-36'>
             <div className='relative -left-6 top-2 mb-2 md:mb-1'>
               <MoveDownRight size={36} strokeWidth={1.5} />
             </div>
 
-            <h4 className='text-[clamp(1.55em,2.5vw,2.75em)]'>
+            <h4 className='text-[clamp(1.25em,2.5vw,2.75em)]'>
               <span className='block'>AI Engineer</span>
               <span className='block'>&amp; Full-Stack Developer</span>
             </h4>
