@@ -11,7 +11,7 @@ export function Navbar() {
         <NavbarBrand />
         <div className='flex items-center gap-8'>
           <div className='hidden lg:block'>
-            <a href='mailto:contact@fadel.dev'>
+            <a href='mailto:fadelabderrahmane4@gmail.com'>
               <MagneticButton variant='outline' size='md' className='border-muted-foreground'>
                 GET IN TOUCH
               </MagneticButton>

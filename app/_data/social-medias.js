@@ -4,15 +4,11 @@ export const socialMedias = [
     title: 'Github',
   },
   {
-    href: 'https://www.linkedin.com/in/fadel-abderrahmane/',
+    href: 'https://www.linkedin.com/in/fadel-abderrahmene-400386285/',
     title: 'LinkedIn',
   },
   {
-    href: 'https://www.instagram.com/fadel/',
+    href: 'https://www.instagram.com/fadel.ab12',
     title: 'Instagram',
-  },
-  {
-    href: 'https://twitter.com/fadel',
-    title: 'Twitter',
   },
 ];
