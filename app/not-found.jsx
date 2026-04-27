@@ -4,7 +4,7 @@ import { Center } from '@/components';
 export const metadata = {
   title: '404',
   description:
-    'Helping brands thrive in the digital world. Located in The Netherlands. Delivering tailor-made digital designs and building interactive websites from scratch. © Code by Dennis',
+    'Building the AI Voice of Algeria. Specializing in Large Language Models, custom Text-to-Speech synthesis, intelligent automation, and high-performance full-stack web applications.',
 };
 
 export default function NotFound() {

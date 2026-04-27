@@ -1,6 +1,6 @@
 'use client';
 
-import { CldImage, CldVideoPlayer } from 'next-cloudinary';
+import Image from 'next/image';
 
 import { Center } from '@/components';
 
@@ -12,24 +12,12 @@ import { Center } from '@/components';
 export function ProjectSlider({ type, source }) {
   const image =
     type === 'image' ? (
-      <CldImage
+      <Image
         src={source}
         className='object-cover'
         fill={true}
+        sizes='25vw'
         alt='project items'
-      />
-    ) : null;
-  const video =
-    type === 'video' ? (
-      <CldVideoPlayer
-        src={source}
-        loop={true}
-        controls={false}
-        muted={true}
-        autoPlay='always'
-        width='100%'
-        height='100%'
-        className='!static !bg-transparent'
       />
     ) : null;
 
@@ -42,7 +30,6 @@ export function ProjectSlider({ type, source }) {
       }}
     >
       {image}
-      {video}
     </Center>
   );
 }

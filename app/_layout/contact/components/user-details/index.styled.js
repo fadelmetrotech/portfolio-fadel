@@ -5,8 +5,12 @@ import { styled } from 'styled-components';
 const containerValue = ({ theme }) => theme?.breakpoints?.container;
 
 export const Container = styled.div`
-  padding-inline: calc(clamp(2.5em, 8vw, 8em) * 2);
+  padding-inline: 1rem;
   margin-inline: auto;
+
+  @media screen and (min-width: 640px) {
+    padding-inline: clamp(2rem, 8vw, calc(clamp(2.5em, 8vw, 8em) * 2));
+  }
 
   @media screen and (min-width: ${containerValue}) {
     max-width: ${containerValue};
@@ -34,6 +38,6 @@ export const ImageWrapper = styled.div`
 `;
 
 export const MainTitle = styled.h2`
-  font-size: calc(clamp(3.25em, 7vw, 8em) * 0.875);
+  font-size: clamp(1.8rem, 7vw, calc(clamp(3.25em, 7vw, 8em) * 0.875));
   line-height: 1.1;
 `;

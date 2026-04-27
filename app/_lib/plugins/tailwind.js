@@ -96,6 +96,9 @@ export const tailwindPlugin = plugin(
         },
         fontFamily: {
           neue_montreal: ['var(--font-neue-montreal)'],
+          montserrat: ['var(--font-montserrat)'],
+          inter: ['var(--font-inter)'],
+          cursive: ['var(--font-cursive)'],
         },
         transitionDuration: {
           1500: '1500ms',
@@ -105,6 +108,9 @@ export const tailwindPlugin = plugin(
         },
         transitionTimingFunction: {
           'in-expo': 'cubic-bezier(0.1, 0, 0.3, 1)',
+        },
+        gridTemplateColumns: {
+          16: 'repeat(16, minmax(0, 1fr))',
         },
       },
     },

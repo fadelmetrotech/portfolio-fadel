@@ -9,7 +9,7 @@ import { MagneticButton, ParallaxFade, ParallaxReveal } from '@/components';
 import { Title, Wrapper } from './index.styled';
 
 const phrase =
-  'Helping brands to stand out in the digital era. Together we will set the new status quo. No nonsense, always on the cutting edge.';
+  'Building the AI Voice of Algeria. From training TTS models on 214 hours of Darija to shipping full-stack platforms that automate real business workflows.';
 
 export function Description() {
   return (
@@ -21,30 +21,18 @@ export function Description() {
           </Title>
         </div>
 
-        <div className='basis-7/12 lg:basis-3/12'>
+        <div className='basis-full lg:basis-4/12'>
           <ParallaxFade>
-            <Balancer as='p' className='mt-2 text-base lg:text-lg'>
-              The combination of my passion for design, code & interaction
-              positions me in a unique place in the web design world.
+            <Balancer
+              as='p'
+              className='mt-2 text-base leading-relaxed text-muted-foreground sm:text-xl lg:text-2xl'
+            >
+              57 repositories. 6+ Hirevo iterations. 4 hackathon wins. My stack
+              spans PyTorch, Next.js, TypeScript, and Python — from model
+              training to production deployment.
             </Balancer>
           </ParallaxFade>
         </div>
-
-        <motion.div
-          whileInView={{ y: '-15%' }}
-          viewport={{ once: true }}
-          transition={{
-            duration: 0.5,
-          }}
-        >
-          <div className='absolute right-0 top-3/4 lg:top-full lg:me-10'>
-            <Link href='/about' passHref>
-              <MagneticButton variant='ghost' size='xl'>
-                About me
-              </MagneticButton>
-            </Link>
-          </div>
-        </motion.div>
       </Wrapper>
     </article>
   );

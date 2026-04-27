@@ -1,11 +1,11 @@
 export const preloaderWords = [
   'Hello',
   'Bonjour',
+  'مرحبا',
+  'سلام',
   'Ciao',
   'Olà',
-  'سلام',
-  'やあ',
-  'Hallå',
-  'Guten tag',
   'Hallo',
+  'やあ',
+  'صباح الخير',
 ];

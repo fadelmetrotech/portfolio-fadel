@@ -1,18 +1,14 @@
 export const socialMedias = [
   {
-    href: 'https://www.awwwards.com/dennissnellenberg/',
-    title: 'Awwwards',
+    href: 'https://github.com/fadelmetrotech',
+    title: 'GitHub',
   },
   {
-    href: 'https://www.instagram.com/codebydennis/',
-    title: 'Instagram',
-  },
-  {
-    href: 'https://dribbble.com/dennissnellenberg',
-    title: 'Dribbble',
-  },
-  {
-    href: 'https://www.linkedin.com/in/dennissnellenberg/',
+    href: 'https://www.linkedin.com/in/fadel-abderrahmane/',
     title: 'LinkedIn',
+  },
+  {
+    href: 'mailto:contact@fadel.dev',
+    title: 'Email',
   },
 ];

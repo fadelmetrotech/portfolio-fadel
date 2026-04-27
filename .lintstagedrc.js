@@ -7,6 +7,4 @@ const buildEslintCommand = filenames =>
 
 module.exports = {
   '*.{js,jsx}': [buildEslintCommand, 'prettier --write'],
-  '*.{css,postcss}': 'stylelint --fix',
-  '*.styled.{js,jsx}': 'stylelint --fix',
 };

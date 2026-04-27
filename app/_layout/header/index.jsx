@@ -2,7 +2,7 @@
 
 import { motion } from 'framer-motion';
 import { MoveDownRight } from 'lucide-react';
-import { CldImage } from 'next-cloudinary';
+import Image from 'next/image';
 
 import { ParallaxSlider } from '@/components';
 
@@ -16,35 +16,37 @@ export function Header() {
       initial='initial'
       animate='enter'
     >
-      <CldImage
-        src='Dennis-Portfolio/images/lapetmmek4fymz68m4u8'
-        className='object-cover md:scale-125 md:object-contain'
+      <Image
+        src='/fadel-hero.png'
+        className='object-cover object-center'
         fill={true}
         sizes='100vw'
-        alt='Dennis Snellenberg Personal Picture'
+        alt='Fadel Abderrahmane - AI Engineer & Full-Stack Developer'
+        priority
+        quality={100}
       />
 
       <div className='relative flex h-full flex-col justify-end gap-2 md:flex-col-reverse md:justify-normal'>
-        <div className='select-none'>
-          <h1 className='text-[max(9em,15vw)]'>
+        <div className='-mb-4 select-none'>
+          <h1 className='text-[max(6em,10vw)]'>
             <ParallaxSlider repeat={4} baseVelocity={2}>
               <span className='pe-12'>
-                Dennis Snellenberg
+                Fadel Abderrahmane
                 <span className='spacer'>—</span>
               </span>
             </ParallaxSlider>
           </h1>
         </div>
 
-        <div className='md:ml-auto'>
-          <div className='mx-10 max-md:my-12 md:mx-36'>
-            <div className='mb-4 md:mb-20'>
-              <MoveDownRight size={28} strokeWidth={1.25} />
+        <div className='mb-16 sm:mb-24 md:mb-60 md:ml-auto'>
+          <div className='mx-4 max-md:my-8 sm:mx-10 md:mx-36'>
+            <div className='relative -left-6 top-2 mb-2 md:mb-1'>
+              <MoveDownRight size={36} strokeWidth={1.5} />
             </div>
 
             <h4 className='text-[clamp(1.55em,2.5vw,2.75em)]'>
-              <span className='block'>Freelance</span>
-              <span className='block'>Designer &amp; Developer</span>
+              <span className='block'>AI Engineer</span>
+              <span className='block'>&amp; Full-Stack Developer</span>
             </h4>
           </div>
         </div>

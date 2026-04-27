@@ -1,18 +1,20 @@
 import {
   Contact,
   Description,
+  Experience,
   Header,
   Navbar,
   Project,
+  SliceSection,
   Thumbnail,
   Transition,
 } from '@/layout';
 
 /** @type {import('next').Metadata} */
 export const metadata = {
-  title: 'Home | Dennis Snellenberg',
+  title: 'Home | Fadel Abderrahmane',
   description:
-    'Helping brands thrive in the digital world. Located in The Netherlands. Delivering tailor-made digital designs and building interactive websites from scratch. © Code by Dennis',
+    'Building the AI Voice of Algeria. Specializing in Large Language Models, custom Text-to-Speech synthesis, intelligent automation, and high-performance full-stack web applications.',
 };
 
 export default function Home() {
@@ -22,8 +24,10 @@ export default function Home() {
       <Header />
       <main>
         <Description />
+        <Experience />
         <Thumbnail />
         <Project />
+        <SliceSection />
       </main>
       <Contact />
     </Transition>

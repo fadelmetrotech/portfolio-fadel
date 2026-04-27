@@ -1,8 +1,12 @@
 export * from './contact';
 export * from './description';
+export * from './experience';
 export * from './header';
 export * from './navbar';
 export * from './offcanvas';
 export * from './project';
+export * from './slice';
 export * from './thumbnail';
+export * from './waveform';
 export * from './transition';
+export { default as AboutIntro } from './about-intro/Index';
