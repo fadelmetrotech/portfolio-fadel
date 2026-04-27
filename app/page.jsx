@@ -6,7 +6,6 @@ import {
   Navbar,
   Project,
   SliceSection,
-  Thumbnail,
   Transition,
 } from '@/layout';
 
@@ -25,7 +24,6 @@ export default function Home() {
       <main>
         <Description />
         <Experience />
-        <Thumbnail />
         <Project />
         <SliceSection />
       </main>

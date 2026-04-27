@@ -1,16 +1,18 @@
 {
-  "name": "dennis-snellenberg-portfolio",
-  "title": "Dennis Snellenberg • Freelance Designer & Developer",
-  "description": "Helping brands thrive in the digital world. Located in The Netherlands. Delivering tailor-made digital designs and building interactive websites from scratch. © Code by Dennis",
+  "name": "fadel-portfolio",
+  "title": "Fadel Abderrahmane • AI Engineer & Full-Stack Developer",
+  "description": "Building the AI Voice of Algeria. Specializing in Large Language Models, custom Text-to-Speech synthesis, intelligent automation, and high-performance full-stack web applications.",
   "author": {
-    "name": "Ali Bagheri",
-    "email": "alibagheri2079.dev@gmail.com",
-    "url": "https://www.github.com/alibagheri2079"
+    "name": "Fadel Abderrahmane",
+    "email": "contact@fadel.dev",
+    "url": "https://github.com/fadelmetrotech"
   },
   "keywords": [
-    "Design",
-    "Develope",
-    "Freelance"
+    "AI",
+    "Developer",
+    "Full-Stack",
+    "LLM",
+    "TTS"
   ],
   "version": "0.1.0",
   "private": true,
