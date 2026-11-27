@@ -8,42 +8,69 @@ import { HangingBadge } from './hanging-badge';
 
 const experiences = [
   {
-    year: '2024',
+    period: '2024 — Present',
     title: 'Voice213',
-    company: 'CTO — Chief Technology Officer',
-    description:
-      'Leading the technology behind a dedicated Text-to-Speech platform for the Algerian dialect (Darija), trained on 214+ hours of processed audio. Owns the complete stack — from PyTorch model training and fine-tuning to the Next.js frontend and real-time inference API.',
+    role: 'CTO',
+    color: '#ea580c',
+    tagline:
+      'Building the AI voice of Algeria: Darija text-to-speech, from model training to production.',
+    stats: [
+      { value: '214h', label: 'Darija audio trained' },
+      { value: 'Real-time', label: 'TTS inference API' },
+      { value: 'End-to-end', label: 'Model → product' },
+    ],
     badge: '/badges/voice213.webp',
     strap: { color: '#1f1f22', text: 'Voice213' },
     align: 'left',
   },
   {
-    year: '2026',
+    period: '2026 — Present',
     title: 'QResto',
-    company: 'Co-founder',
-    description:
-      'Co-founded QResto, an AI-powered QR menu and table-ordering platform for Algerian restaurants. Guests scan the table QR code, browse the menu, get AI dish recommendations and send their order straight to staff; owners digitize paper menus in seconds with GPT-4o vision.',
+    role: 'Co-founder',
+    color: '#d9472a',
+    tagline: 'AI-powered QR menus and table ordering for Algerian restaurants.',
+    stats: [
+      { value: '3 apps', label: 'Client · Waiter · Owner' },
+      { value: 'GPT-4o', label: 'Paper menu → digital' },
+      { value: 'FR · AR · EN', label: 'Multilingual' },
+    ],
     badge: '/badges/qresto.webp',
     strap: { color: '#8f2a14', text: 'QResto' },
     align: 'right',
   },
   {
-    year: '2026',
+    period: '2026 — Present',
     title: 'Amana',
-    company: 'Project Leader',
-    description:
-      'Leading Amana, a Canada → Algeria (CAD to DZD) transfer service. Customers sign in with Google, send a request and follow every transfer step by step with receipts, while the operations team works from a secure dashboard with permissions, audit trail and reports.',
+    role: 'Project Leader',
+    color: '#1652f0',
+    tagline: 'Canada → Algeria money transfers, tracked step by step.',
+    stats: [
+      { value: 'CAD → DZD', label: 'Canada to Algeria' },
+      { value: '4 steps', label: 'Live transfer tracking' },
+      { value: '4 payouts', label: 'CCP · BaridiMob · Bank · Cash' },
+    ],
     badge: '/badges/amana.webp',
     strap: { color: '#0e2a8a', text: 'Amana' },
     align: 'left',
   },
 ];
 
+const reveal = {
+  hidden: { opacity: 0, y: 28 },
+  show: i => ({
+    opacity: 1,
+    y: 0,
+    transition: { duration: 0.7, delay: i * 0.08, ease: [0.33, 1, 0.68, 1] },
+  }),
+};
+
 function ExperienceCard({
-  year,
+  period,
   title,
-  company,
-  description,
+  role,
+  color,
+  tagline,
+  stats,
   badge,
   strap,
   align,
@@ -78,20 +105,68 @@ function ExperienceCard({
       {/* Text Side */}
       <motion.div
         style={{ y }}
-        className='flex flex-1 flex-col justify-center gap-4 lg:gap-6'
+        initial='hidden'
+        whileInView='show'
+        viewport={{ once: true, margin: '-15%' }}
+        className='flex flex-1 flex-col justify-center gap-6 lg:gap-8'
       >
-        <span className='text-xs uppercase tracking-[0.3em] text-muted-foreground sm:text-sm'>
-          {year}
-        </span>
-        <h3 className='text-[clamp(2em,5vw,5.5em)] font-semibold leading-[1.05]'>
+        <motion.div
+          custom={0}
+          variants={reveal}
+          className='flex items-center gap-4 text-xs font-medium uppercase tracking-[0.3em] text-muted-foreground sm:text-sm'
+        >
+          <span className='font-semibold text-foreground'>
+            {String(index + 1).padStart(2, '0')}
+          </span>
+          <span className='h-px w-10 bg-foreground/30' />
+          <span>{period}</span>
+        </motion.div>
+
+        <motion.h3
+          custom={1}
+          variants={reveal}
+          className='text-[clamp(3rem,8vw,8.5rem)] font-bold leading-[0.9] tracking-tighter'
+        >
           {title}
-        </h3>
-        <p className='text-base font-semibold text-foreground/75 sm:text-xl lg:text-2xl'>
-          {company}
-        </p>
-        <p className='mt-1 max-w-xl text-[0.95rem] leading-[1.8] text-foreground/60 sm:text-lg lg:text-xl lg:leading-[1.75]'>
-          {description}
-        </p>
+        </motion.h3>
+
+        <motion.span
+          custom={2}
+          variants={reveal}
+          className='inline-flex w-fit items-center gap-2 rounded-full px-5 py-2 text-xs font-semibold uppercase tracking-[0.22em] text-white sm:text-sm'
+          style={{ backgroundColor: color }}
+        >
+          <span className='size-1.5 rounded-full bg-white/80' />
+          {role}
+        </motion.span>
+
+        <motion.p
+          custom={3}
+          variants={reveal}
+          className='max-w-xl text-[clamp(1.25rem,2.1vw,2rem)] font-medium leading-snug tracking-tight text-foreground/85'
+        >
+          {tagline}
+        </motion.p>
+
+        <motion.dl
+          custom={4}
+          variants={reveal}
+          className='grid max-w-xl grid-cols-3 gap-4 border-t border-foreground/15 pt-6 sm:gap-8'
+        >
+          {stats.map(stat => (
+            <div key={stat.label} className='flex flex-col gap-1.5'>
+              <dt
+                className='text-[clamp(1.05rem,2.2vw,2rem)] font-semibold leading-none tracking-tight'
+                style={{ color }}
+              >
+                {stat.value}
+              </dt>
+              <dd className='text-[0.7rem] uppercase leading-snug tracking-[0.14em] text-muted-foreground sm:text-xs'>
+                {stat.label}
+              </dd>
+            </div>
+          ))}
+        </motion.dl>
       </motion.div>
 
       {/* Badge Side */}

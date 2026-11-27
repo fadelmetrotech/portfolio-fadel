@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 
-import { MagneticButton } from '@/components';
+import { LocalTime, MagneticButton } from '@/components';
 import { socialMedias } from '@/data';
 import { randomId } from '@/utils';
 
@@ -34,7 +34,7 @@ export function SocialInfo() {
           <div>
             <ListTitle>Local time</ListTitle>
             <p className='mt-7'>
-              <time>04:01 PM GMT+1</time>
+              <LocalTime />
             </p>
           </div>
           <div>
