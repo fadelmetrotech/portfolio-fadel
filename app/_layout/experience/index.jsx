@@ -20,7 +20,7 @@ const experiences = [
       { value: 'End-to-end', label: 'Model → product' },
     ],
     badge: '/badges/voice213.webp',
-    strap: { color: '#1f1f22', text: 'Voice213' },
+    strap: { color: '#c54714', pattern: '/badges/strap-voice213.png' },
     align: 'left',
   },
   {
@@ -35,7 +35,7 @@ const experiences = [
       { value: 'FR · AR · EN', label: 'Multilingual' },
     ],
     badge: '/badges/qresto.webp',
-    strap: { color: '#8f2a14', text: 'QResto' },
+    strap: { color: '#ce4123', pattern: '/badges/strap-qresto.png' },
     align: 'right',
   },
   {
@@ -50,7 +50,7 @@ const experiences = [
       { value: '4 payouts', label: 'CCP · BaridiMob · Bank · Cash' },
     ],
     badge: '/badges/amana.webp',
-    strap: { color: '#0e2a8a', text: 'Amana' },
+    strap: { color: '#174ddd', pattern: '/badges/strap-amana.png' },
     align: 'left',
   },
 ];

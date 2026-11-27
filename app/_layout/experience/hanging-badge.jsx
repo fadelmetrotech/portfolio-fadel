@@ -67,32 +67,42 @@ function Clip() {
   );
 }
 
-/** Printed fabric lanyard strap that fades out toward the top. */
-function Strap({ color, text }) {
-  const print = Array.from({ length: 12 }, () => text).join('   •   ');
+/**
+ * Printed fabric lanyard strap in the brand color, with the brand logo
+ * repeated along it. Fades out toward the top.
+ */
+function Strap({ color, pattern }) {
   return (
     <div
       className='relative z-10 h-[clamp(120px,22vh,230px)] w-[30px] overflow-hidden rounded-b-[4px]'
       style={{
-        background: `linear-gradient(90deg, rgba(0,0,0,0.28), rgba(255,255,255,0.08) 35%, rgba(0,0,0,0.05) 65%, rgba(0,0,0,0.3)), ${color}`,
+        backgroundColor: color,
         maskImage: 'linear-gradient(to bottom, transparent, #000 35%)',
         WebkitMaskImage: 'linear-gradient(to bottom, transparent, #000 35%)',
       }}
       aria-hidden='true'
     >
-      {/* stitching */}
-      <div className='absolute inset-y-0 left-[3px] border-l border-dashed border-white/25' />
-      <div className='absolute inset-y-0 right-[3px] border-r border-dashed border-white/25' />
-      <span
-        className='absolute inset-x-0 bottom-2 whitespace-nowrap text-[10px] font-semibold uppercase tracking-[0.25em] text-white/70'
+      {/* printed logos, anchored at the clip end */}
+      <div
+        className='absolute inset-0 opacity-90'
         style={{
-          writingMode: 'vertical-rl',
-          transform: 'rotate(180deg)',
-          marginInline: 'auto',
+          backgroundImage: `url(${pattern})`,
+          backgroundRepeat: 'repeat-y',
+          backgroundSize: '30px auto',
+          backgroundPosition: 'center bottom',
         }}
-      >
-        {print}
-      </span>
+      />
+      {/* fabric shading */}
+      <div
+        className='absolute inset-0'
+        style={{
+          background:
+            'linear-gradient(90deg, rgba(0,0,0,0.28), rgba(255,255,255,0.1) 35%, rgba(0,0,0,0.04) 65%, rgba(0,0,0,0.3))',
+        }}
+      />
+      {/* stitching */}
+      <div className='absolute inset-y-0 left-[3px] border-l border-dashed border-white/30' />
+      <div className='absolute inset-y-0 right-[3px] border-r border-dashed border-white/30' />
     </div>
   );
 }
@@ -140,7 +150,7 @@ export function HangingBadge({ src, alt, strap, index = 0 }) {
         className='flex flex-col items-center will-change-transform'
         style={{ rotate: swing, rotateY: twist, transformOrigin: '50% 0%' }}
       >
-        <Strap color={strap.color} text={strap.text} />
+        <Strap color={strap.color} pattern={strap.pattern} />
         <Clip />
 
         <motion.div
