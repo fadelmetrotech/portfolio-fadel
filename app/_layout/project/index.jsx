@@ -45,7 +45,7 @@ const websiteItems = [
 const appItems = [
   {
     src: '/projects/wassile-app.webp',
-    alt: 'Wassile Login',
+    alt: 'Wassile Client Home',
     label: 'Wassile',
   },
   {
