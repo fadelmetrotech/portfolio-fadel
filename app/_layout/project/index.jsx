@@ -62,12 +62,12 @@ const websiteItems = [
 const appItems = [
   {
     src: '/projects/wassile-app.webp',
-    alt: 'Wassile',
+    alt: 'Wassile Login',
     label: 'Wassile',
   },
   {
     src: '/projects/qresto-app.webp',
-    alt: 'QResto Menu',
+    alt: 'QResto Login',
     label: 'QResto',
     href: 'https://qresto.food',
     internal: false,
