@@ -40,17 +40,6 @@ const websiteItems = [
     bg: '#13131a',
     internal: false,
   },
-  {
-    src: '/projects/nexus.png',
-    alt: 'Nexus',
-    title: 'Nexus',
-    year: '2025',
-    description:
-      'Platform for a medical hackathon connecting future healthcare leaders with engineering talent to build real solutions.',
-    href: 'https://github.com/fadelmetrotech',
-    bg: '#0b0e1a',
-    internal: false,
-  },
 ];
 
 const appItems = [
