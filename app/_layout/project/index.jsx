@@ -38,15 +38,8 @@ const websiteItems = [
 const appItems = [
   {
     src: '/projects/wassile-app.webp',
-    alt: 'Wassile Client Home',
+    alt: 'Wassile Client Home (light)',
     label: 'Wassile',
-  },
-  {
-    src: '/projects/qresto-app.webp',
-    alt: 'QResto Client Menu',
-    label: 'QResto',
-    href: 'https://qresto.food',
-    internal: false,
   },
   {
     src: '/projects/amana-app.webp',

@@ -3,7 +3,8 @@
 import { useRef } from 'react';
 
 import { motion, useScroll, useTransform } from 'framer-motion';
-import Image from 'next/image';
+
+import { HangingBadge } from './hanging-badge';
 
 const experiences = [
   {
@@ -13,6 +14,7 @@ const experiences = [
     description:
       'Leading the technology behind a dedicated Text-to-Speech platform for the Algerian dialect (Darija), trained on 214+ hours of processed audio. Owns the complete stack — from PyTorch model training and fine-tuning to the Next.js frontend and real-time inference API.',
     badge: '/badges/voice213.webp',
+    strap: { color: '#1f1f22', text: 'Voice213' },
     align: 'left',
   },
   {
@@ -22,6 +24,7 @@ const experiences = [
     description:
       'Co-founded QResto, an AI-powered QR menu and table-ordering platform for Algerian restaurants. Guests scan the table QR code, browse the menu, get AI dish recommendations and send their order straight to staff; owners digitize paper menus in seconds with GPT-4o vision.',
     badge: '/badges/qresto.webp',
+    strap: { color: '#8f2a14', text: 'QResto' },
     align: 'right',
   },
   {
@@ -31,6 +34,7 @@ const experiences = [
     description:
       'Leading Amana, a Canada → Algeria (CAD to DZD) transfer service. Customers sign in with Google, send a request and follow every transfer step by step with receipts, while the operations team works from a secure dashboard with permissions, audit trail and reports.',
     badge: '/badges/amana.webp',
+    strap: { color: '#0e2a8a', text: 'Amana' },
     align: 'left',
   },
 ];
@@ -41,6 +45,7 @@ function ExperienceCard({
   company,
   description,
   badge,
+  strap,
   align,
   index,
 }) {
@@ -94,21 +99,12 @@ function ExperienceCard({
         style={{ y: useTransform(scrollYProgress, [0, 1], [40, -40]) }}
         className='flex flex-1 items-center justify-center'
       >
-        <div
-          className='relative aspect-[300/380] h-auto w-[min(300px,75vw)] overflow-hidden rounded-2xl bg-secondary lg:aspect-[360/460] lg:w-[360px]'
-          style={{
-            boxShadow:
-              '0 32px 80px -12px rgba(0,0,0,0.35), 0 8px 24px -4px rgba(0,0,0,0.15)',
-          }}
-        >
-          <Image
-            src={badge}
-            fill
-            sizes='360px'
-            alt={`${title} badge`}
-            className='object-cover'
-          />
-        </div>
+        <HangingBadge
+          src={badge}
+          alt={`${title} badge`}
+          strap={strap}
+          index={index}
+        />
       </motion.div>
     </motion.div>
   );
