@@ -12,7 +12,7 @@ export const projectOptions = {
   second: [
     {
       type: 'image',
-      source: '/projects/hirevo.webp',
+      source: '/projects/qresto.webp',
     },
     {
       type: 'image',

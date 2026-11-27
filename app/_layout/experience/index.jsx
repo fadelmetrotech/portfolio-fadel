@@ -9,20 +9,29 @@ const experiences = [
   {
     year: '2024',
     title: 'Voice213',
-    company: 'Co-founder & Lead AI Developer',
+    company: 'CTO — Chief Technology Officer',
     description:
-      'Created a dedicated Text-to-Speech platform optimized for the Algerian dialect (Darija), trained on 214+ hours of processed audio. Built the complete stack — from PyTorch model training and fine-tuning to Next.js frontend and real-time inference API deployment.',
-    badge: '/badges/badge1.png',
+      'Leading the technology behind a dedicated Text-to-Speech platform for the Algerian dialect (Darija), trained on 214+ hours of processed audio. Owns the complete stack — from PyTorch model training and fine-tuning to the Next.js frontend and real-time inference API.',
+    badge: '/badges/voice213.webp',
     align: 'left',
   },
   {
-    year: '2025',
-    title: 'Current Position',
-    company: 'Hirevo — AI Engineer & Full-Stack Developer',
+    year: '2026',
+    title: 'QResto',
+    company: 'Co-founder',
     description:
-      'Building Hirevo through 6+ iterations from v0 to v2.5 — an AI-powered hiring platform featuring intelligent candidate matching, automated screening, and data-driven dashboards. Simultaneously developing Confirmili, an AI e-commerce chatbot automating order confirmations via native Darija voice synthesis.',
-    badge: '/badges/badge2.png',
+      'Co-founded QResto, an AI-powered QR menu and table-ordering platform for Algerian restaurants. Guests scan the table QR code, browse the menu, get AI dish recommendations and send their order straight to staff; owners digitize paper menus in seconds with GPT-4o vision.',
+    badge: '/badges/qresto.webp',
     align: 'right',
+  },
+  {
+    year: '2026',
+    title: 'Amana',
+    company: 'Project Leader',
+    description:
+      'Leading Amana, a Canada → Algeria (CAD to DZD) transfer service. Customers sign in with Google, send a request and follow every transfer step by step with receipts, while the operations team works from a secure dashboard with permissions, audit trail and reports.',
+    badge: '/badges/amana.webp',
+    align: 'left',
   },
 ];
 
@@ -122,7 +131,7 @@ export function Experience() {
 
       <div className='flex flex-col'>
         {experiences.map((exp, index) => (
-          <ExperienceCard key={exp.year} {...exp} index={index} />
+          <ExperienceCard key={exp.title} {...exp} index={index} />
         ))}
       </div>
     </section>

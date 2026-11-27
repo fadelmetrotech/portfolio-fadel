@@ -7,10 +7,10 @@ export const thumbnailOptions = [
     mobile: true,
   },
   {
-    href: '/work/hirevo',
-    title: 'Hirevo',
-    image: '/projects/hirevo/landing.png',
-    tags: 'FastAPI · Qdrant · React Native · Next.js',
+    href: 'https://qresto.food',
+    title: 'QResto',
+    image: '/projects/qresto.webp',
+    tags: 'Next.js · MongoDB · GPT-4o · R2',
   },
   {
     href: 'https://github.com/fadelmetrotech',

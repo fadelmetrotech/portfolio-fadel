@@ -87,13 +87,7 @@ const timeline = [
     year: '2024',
     event: 'Voice213',
     detail:
-      'Co-founded the first dedicated Algerian Darija TTS platform — 214+ hours of training data, custom CFM architecture, real-time inference API.',
-  },
-  {
-    year: '2025',
-    event: 'Hirevo v0 → v2.5',
-    detail:
-      '6+ iterations from basic job matching to full semantic vector search with Qdrant — web platform + mobile app with Darija AI assistant.',
+      'CTO of the first dedicated Algerian Darija TTS platform — 214+ hours of training data, custom CFM architecture, real-time inference API.',
   },
   {
     year: '2025',
@@ -107,12 +101,24 @@ const timeline = [
     detail:
       'Shipped a full Next.js application from zero under hackathon pressure at NCS 2025.',
   },
+  {
+    year: '2026',
+    event: 'QResto',
+    detail:
+      'Co-founded an AI-powered QR menu and table-ordering platform for Algerian restaurants.',
+  },
+  {
+    year: '2026',
+    event: 'Amana',
+    detail:
+      'Project leader of a Canada → Algeria (CAD to DZD) transfer service with live tracking and receipts.',
+  },
 ];
 
 const stats = [
   { value: '57', label: 'Repositories' },
   { value: '214h', label: 'Darija audio trained' },
-  { value: '6+', label: 'Hirevo iterations' },
+  { value: '4', label: 'Live client products' },
   { value: '4', label: 'Hackathon projects' },
 ];
 

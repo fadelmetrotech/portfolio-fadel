@@ -27,13 +27,6 @@ const websiteItems = [
     internal: false,
   },
   {
-    src: '/projects/hirevo/landing.png',
-    alt: 'Hirevo',
-    href: 'https://github.com/fadelmetrotech',
-    bg: '#080c18',
-    internal: false,
-  },
-  {
     src: '/projects/elevate-dashboard.png',
     alt: 'Elevate Dashboard',
     href: 'https://github.com/fadelmetrotech',
@@ -50,7 +43,7 @@ const appItems = [
   },
   {
     src: '/projects/qresto-app.webp',
-    alt: 'QResto Login',
+    alt: 'QResto Client Menu',
     label: 'QResto',
     href: 'https://qresto.food',
     internal: false,
@@ -71,20 +64,6 @@ const appItems = [
     src: '/projects/voice213-app.png',
     alt: 'Voice213 Tools',
     label: 'Voice213',
-    href: 'https://github.com/fadelmetrotech',
-    internal: false,
-  },
-  {
-    src: '/projects/hirevo/app-home.png',
-    alt: 'Hirevo App',
-    label: 'Hirevo',
-    href: 'https://github.com/fadelmetrotech',
-    internal: false,
-  },
-  {
-    src: '/projects/hirevo/app-ai-chat.png',
-    alt: 'Hirevo AI Chat',
-    label: 'Hirevo',
     href: 'https://github.com/fadelmetrotech',
     internal: false,
   },
