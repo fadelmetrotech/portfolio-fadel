@@ -8,6 +8,24 @@ import Link from 'next/link';
 
 const websiteItems = [
   {
+    src: '/projects/mouline.webp',
+    alt: 'Mouline',
+    href: 'https://mouline.site',
+    internal: false,
+  },
+  {
+    src: '/projects/doramoto.webp',
+    alt: 'Dora Moto',
+    href: 'https://doramoto.store',
+    internal: false,
+  },
+  {
+    src: '/projects/qresto.webp',
+    alt: 'QResto',
+    href: 'https://qresto.food',
+    internal: false,
+  },
+  {
     src: '/projects/elevate.png',
     alt: 'Elevate',
     href: 'https://github.com/fadelmetrotech',
@@ -43,6 +61,23 @@ const websiteItems = [
 
 const appItems = [
   {
+    src: '/projects/wassile-app.webp',
+    alt: 'Wassile',
+    label: 'Wassile',
+  },
+  {
+    src: '/projects/qresto-app.webp',
+    alt: 'QResto Menu',
+    label: 'QResto',
+    href: 'https://qresto.food',
+    internal: false,
+  },
+  {
+    src: '/projects/amana-app.webp',
+    alt: 'Amana App',
+    label: 'Amana',
+  },
+  {
     src: '/projects/voice213-screen1.png',
     alt: 'Voice213',
     label: 'Voice213',
@@ -72,6 +107,21 @@ const appItems = [
   },
 ];
 
+/** Renders a Link when the project has a public URL, otherwise a plain div. */
+function ProjectLink({ href, internal, children, ...props }) {
+  if (!href) return <div {...props}>{children}</div>;
+  return (
+    <Link
+      href={href}
+      target={internal ? undefined : '_blank'}
+      rel={internal ? undefined : 'noopener noreferrer'}
+      {...props}
+    >
+      {children}
+    </Link>
+  );
+}
+
 function IPhoneFrame({ src, alt, href, label, internal, i }) {
   return (
     <motion.div
@@ -82,11 +132,7 @@ function IPhoneFrame({ src, alt, href, label, internal, i }) {
       whileHover={{ y: -8, scale: 1.03 }}
       className='flex flex-col items-center gap-4'
     >
-      <Link
-        href={href}
-        target={internal ? undefined : '_blank'}
-        rel={internal ? undefined : 'noopener noreferrer'}
-      >
+      <ProjectLink href={href} internal={internal}>
         {/* iPhone 13 Pro Max body */}
         <div
           className='relative overflow-hidden'
@@ -125,7 +171,7 @@ function IPhoneFrame({ src, alt, href, label, internal, i }) {
             style={{ width: '30%', height: '5px', borderRadius: '5px' }}
           />
         </div>
-      </Link>
+      </ProjectLink>
       <span className='text-base font-medium uppercase tracking-[0.2em] text-background/50'>
         {label}
       </span>
@@ -164,10 +210,9 @@ function MacbookFrame({ src, alt, href, internal, i }) {
       className='flex flex-col items-center'
       style={{ perspective: '2000px' }}
     >
-      <Link
+      <ProjectLink
         href={href}
-        target={internal ? undefined : '_blank'}
-        rel={internal ? undefined : 'noopener noreferrer'}
+        internal={internal}
         className='group relative w-full'
         onMouseMove={handleMouseMove}
         onMouseLeave={handleMouseLeave}
@@ -211,7 +256,7 @@ function MacbookFrame({ src, alt, href, internal, i }) {
           <div className='relative mx-auto mt-[-0.2vw] h-[0.8vw] w-[90%] rounded-b-[1vw] bg-[#3a3a3c] shadow-lg' />
           <div className='mx-auto h-[0.4vw] w-[15%] rounded-b-[0.5vw] bg-[#1c1c1e]' />
         </motion.div>
-      </Link>
+      </ProjectLink>
       <span className='mt-12 text-base font-bold uppercase tracking-[0.4em] text-foreground/40'>
         {alt}
       </span>
