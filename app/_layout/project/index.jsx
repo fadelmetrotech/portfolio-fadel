@@ -74,7 +74,7 @@ const appItems = [
   },
   {
     src: '/projects/amana-app.webp',
-    alt: 'Amana App',
+    alt: 'Amana Login',
     label: 'Amana',
   },
   {
