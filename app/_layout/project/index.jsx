@@ -14,12 +14,6 @@ const websiteItems = [
     internal: false,
   },
   {
-    src: '/projects/doramoto.webp',
-    alt: 'Dora Moto',
-    href: 'https://doramoto.store',
-    internal: false,
-  },
-  {
     src: '/projects/qresto.webp',
     alt: 'QResto',
     href: 'https://qresto.food',
